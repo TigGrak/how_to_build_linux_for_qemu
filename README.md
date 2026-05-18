@@ -1,0 +1,2 @@
+# how_to_build_linux_for_qemu
+学习如何为龙芯qemu构建linux内核并塞入Buildroot工具环境
